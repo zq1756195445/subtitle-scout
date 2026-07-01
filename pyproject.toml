@@ -1,0 +1,13 @@
+[project]
+name = "subtitle-scout"
+version = "0.1.0"
+description = "Find, download, match, and verify one subtitle per local video episode."
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+subtitle-scout = "subtitle_scout.__main__:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
